@@ -71,23 +71,23 @@ I am open to AI engineering and software development opportunities. The quickest
 
 **.NET**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,git&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=cs,dotnet,git&theme=light&perline=8" alt=".NET stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cgit&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=cs%2Cdotnet%2Cgit&theme=light&perline=8" alt=".NET stack"></picture>
 
 **AI and data science**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,r,postgres,mysql&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=py,r,postgres,mysql&theme=light&perline=8" alt="Data science stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cr%2Cpostgres%2Cmysql&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=py%2Cr%2Cpostgres%2Cmysql&theme=light&perline=8" alt="Data science stack"></picture>
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=&logoColor=white" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=&logoColor=white" alt="Seaborn"> <img src="https://img.shields.io/badge/Jupyter-C2560C?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/Tableau-B45309?style=for-the-badge&logo=&logoColor=white" alt="Tableau">
 
 **AI / ML and generative AI**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,py&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,py&theme=light&perline=8" alt="ML stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tensorflow%2Cpytorch%2Csklearn%2Cpy&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=tensorflow%2Cpytorch%2Csklearn%2Cpy&theme=light&perline=8" alt="ML stack"></picture>
 
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/LLMs-4338CA?style=for-the-badge&logo=&logoColor=white" alt="LLMs">
 
 **Developer**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cs,js,html,css,react,fastapi,git,github,vscode,docker,linux,aws,gcp&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=py,cs,js,html,css,react,fastapi,git,github,vscode,docker,linux,aws,gcp&theme=light&perline=8" alt="Developer stack"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccs%2Cjs%2Chtml%2Ccss%2Creact%2Cfastapi%2Cgit%2Cgithub%2Cvscode%2Cdocker%2Clinux%2Caws%2Cgcp&theme=dark&perline=8"><img src="https://skillicons.dev/icons?i=py%2Ccs%2Cjs%2Chtml%2Ccss%2Creact%2Cfastapi%2Cgit%2Cgithub%2Cvscode%2Cdocker%2Clinux%2Caws%2Cgcp&theme=light&perline=8" alt="Developer stack"></picture>
 
 <details>
 <summary><b>Detailed competency map</b></summary>
@@ -122,4 +122,4 @@ I am open to AI engineering and software development opportunities. The quickest
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=tarakashokrao12345@gmail.com&amp;cc=tarakdhone@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f766e,50:4338ca,100:3730a3"><img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f766e,50:4338ca,100:3730a3" alt="" width="100%"></picture>
+<img src="assets/footer.svg" alt="" width="100%">

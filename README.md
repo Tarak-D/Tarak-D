@@ -25,7 +25,7 @@ I am an AI engineer and full-stack developer who builds AI agents and the produc
 
 **What backs it up**
 
-I have placed 1st at Hack4Humanity, co-invented a registered design and published a book on river clean-up technology.
+I have placed 1st at Hack4Humanity (Regional Level, International) by IEEE and BRAIN, co-invented a registered design and published a book on river clean-up technology.
 
 I am open to AI engineering and software development opportunities. The quickest way to reach me is through the LinkedIn or Gmail buttons on this page.
 
@@ -57,8 +57,8 @@ I am open to AI engineering and software development opportunities. The quickest
 
 ## Achievements
 
-- **1st rank**, Hack4Humanity 2026, with StateJar
-- **Winner**, Smart India Hackathon internal selection
+- **1st rank, Regional Level (International)**, Hack4Humanity 2026 by IEEE and BRAIN, with StateJar
+- **Winner**, Smart India Hackathon (SIH) internal hackathon
 - **Runner-up**, GDG Hackathon at ADYPU, with LifeLine AI
 - **4th rank**, Tableau competition
 - **Oracle Cloud AI Foundations Associate**, scored 98%
@@ -107,7 +107,7 @@ I am open to AI engineering and software development opportunities. The quickest
 
 ## GitHub activity
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Tarak-D&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Tarak-D&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true" alt="GitHub stats"></picture>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Tarak-D&show_icons=true&theme=tokyonight&hide_border=true"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Tarak-D&show_icons=true&theme=default&hide_border=true" alt="GitHub stats"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Tarak-D&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tarak-D&layout=compact&langs_count=8&theme=default&hide_border=true" alt="Top languages"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Tarak-D&theme=tokyonight&hide_border=true"><img height="170" src="https://streak-stats.demolab.com?user=Tarak-D&theme=default&hide_border=true" alt="Contribution streak"></picture></p>
@@ -122,4 +122,4 @@ I am open to AI engineering and software development opportunities. The quickest
 <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=tarakashokrao12345@gmail.com&amp;cc=tarakdhone@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:134e4a,50:1e1b4b,100:0d1117"><img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f766e,50:4338ca,100:3730a3" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f766e,50:4338ca,100:3730a3"><img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0f766e,50:4338ca,100:3730a3" alt="" width="100%"></picture>
